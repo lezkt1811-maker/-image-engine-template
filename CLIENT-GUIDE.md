@@ -21,7 +21,7 @@ Your site's name and details are stored in one file, `config.json`. You change i
    - **author_name**: your business name, shown on each picture page.
    - **pinterest_handle**: your Pinterest username, without the @.
    - **site_description**: one or two sentences about your work. Keep the quotation marks.
-4. Tap **Commit changes**. The site rebuilds in about a minute.
+4. Tap **Commit changes**. The site rebuilds in 1 to 3 minutes.
 
 **Be careful with:** the quotation marks, the commas between lines, and the curly braces `{ }`. Leave out a comma or quote and the site will not update. If that happens, ask your web helper.
 
@@ -47,11 +47,11 @@ You can do this from a computer or from a phone.
 
 ## 3. Wait for the update
 
-After you commit, the website rebuilds automatically. This usually takes **1 to 3 minutes**. You can check progress on the **Actions** tab of the project page. A green checkmark means it's done.
+After you commit, the website rebuilds automatically. This usually takes **1 to 3 minutes**. You can check progress on the **Actions** tab of the project page. A green checkmark means the pages are built; the live site updates a minute or so after that.
 
 ## 4. Check your live website
 
-1. Open your website address (for example, `https://gallery.yourdomain.com`).
+1. Open your website address. Your web helper gives you this address; it looks like `https://gallery.yourdomain.com` or `https://yourname.github.io/your-gallery`.
 2. Your picture should appear in the gallery grid.
 3. Tap the picture to see its own page.
 
@@ -59,7 +59,7 @@ If the picture does not appear after 5 minutes, check the **Actions** tab for a 
 
 ## 5. Pinterest and the 24-hour window
 
-Your website publishes an RSS feed at `https://gallery.yourdomain.com/rss.xml`. Pinterest reads this feed and can create a pin for each new picture automatically.
+Your website publishes an RSS feed at your website address followed by `/rss.xml` (for example, `https://gallery.yourdomain.com/rss.xml`). Pinterest reads this feed and can create a pin for each new picture automatically.
 
 - Pinterest checks the feed about **once every 24 hours**. A new picture can take **up to 24 hours** to appear as a pin.
 - Each pin links back to the picture's page on your website.
@@ -70,7 +70,7 @@ Pinterest changes its menus from time to time, so the names below may differ sli
 1. Log in to Pinterest with a **business account**. If you have a personal account, convert it in your account settings.
 2. Claim your website domain in Pinterest's website settings (Pinterest gives you a short code to add to the site, or a file to upload).
 3. Set up automatic pin creation from an RSS feed in Pinterest's publishing tools.
-4. Paste `https://gallery.yourdomain.com/rss.xml` and choose a board.
+4. Paste your feed address (your website address followed by `/rss.xml`) and choose a board.
 5. Test it first on a **secret board** before using a public one.
 
 Pictures appear as pins after Pinterest reads the feed, which happens about once a day.
